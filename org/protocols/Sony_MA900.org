@@ -1,0 +1,135 @@
+#+OPTIONS: toc:nil
+#+TITLE: Cell Sorting Protocol — Sony MA900
+
+* Materials/Reagents (Mostly available at the flow core)
+  - Sample tubes and suitable adapters
+  - 5 mL collection tubes (Don't forget media)
+  - Bring FA3 for rinsing between samples
+  - Cleaning chip
+  - 100 µm sorting chip
+  - 70% ethanol (EtOH).
+  - Deionized (DI) water. Fill the instrument bottle with Milli-Q water
+    in room 4208.
+  - Sheath fluid
+  - Undiluted automatic setup beads (cold room 4213)
+  - PBS for the post-sort rinse
+  - 10% bleach for shutdown
+
+* Procedures
+ (Note: Step1-3 are only necessary when the core is unstaffed)
+1. System Startup and Cleaning
+   - Turn on the compressed air supply and the hood.
+   - Unscrew the deflection plates and wipe them with a Kimwipe
+     moistened with 70% EtOH. *Never wipe the plates dry.*
+   - Wipe the inside of the sample collection chamber from top to
+     bottom. Clean the door last.
+   - Reinstall the deflection plates, tighten them by hand, and check
+     that they are secure.
+   - Press *POWER/STANDBY* on the front panel of the main unit. Verify
+     that the LCD displays “Standby.”
+   - Launch the MA software. In *Maintenance*, select *Ethanol
+     Priming* (not *Ethanol Cleaning*) and follow the on-screen
+     instructions.
+
+2. Ethanol Priming and Rinses
+   - Ethanol priming (~5–8 min)
+     1) Check the liquid levels.
+     2) Connect the two tubes on the side wall to each other to bypass
+        the sheath filter.
+     3) Move the blue sheath line from the sheath tank to port A.
+     4) Move the DI water line to port B.
+     5) Take the cleaning chip from the drawer and insert it with the
+        label at the top and facing you. Set its packaging to the side
+        inside the chamber.
+     6) Click *Next*, then *Start*.
+   - DI water rinse (5–8 min)
+     1) Move the DI water line from port B back to the DI water supply.
+     2) Click *Start*.
+   - Sheath rinse
+     1) Reconnect the sheath filter in its original position.
+     2) Move the sheath line from port A back to the sheath tank.
+     3) Click *Start*. The sign-in screen should appear when the rinse
+        finishes.
+
+3. Sorting Chip Setup and Calibration
+   - Sign in with the lab account.
+   - Scan the sorting chip with the pop-up camera. Use the 100 µm chip
+     and *Targeted* mode for most experiments, including plate sorts.
+   - Return the cleaning chip to its bag and store it in the drawer
+     (can reuse).  Load the sorting chip with the 100 µm mark at the
+     top and facing you.
+   - Select all lasers and choose the *Standard* configuration.
+   - Run *Sheath Filter Debubble* during setup. Verify that sheath fluid
+     drips from the sample probe tip.
+   - Select *Automatic Calibration*. Always include sort calibration
+     when preparing to sort.
+   - Vortex the automatic setup beads to mix. The suspension should
+     appear blue. If less than 1 mL is available, replenish it from the
+     stock bottle currently in use.
+   - Load at least 1 mL of undiluted beads in a sample tube. Start a timer
+     when calibration begins and record the elapsed time.
+   - Select *Targeted* mode. Use a maximum event rate of 4,000 events/s.
+   - Record the startup readouts in the spreadsheet. Return the beads
+     to cold room 4213 when calibration is complete.
+   - In the *Cytometer* tab, turn on the lights and temperature control.
+   - Run *Probe Wash*. Time how long the indicator takes to change from
+     blinking to solid green and record that time in the spreadsheet.
+
+4. Sample Setup and Analysis
+   - Prepare approximately 10 mL of 10% bleach and 12 mL of DI water
+     for shutdown.
+   - Sign in with the lab account if needed. Select a previous
+     experiment at the bottom of the left panel, enter a name for the
+     new experiment, and click *Create New Experiment* at the bottom
+     right.
+   - Check the fluid levels at the bottom right of the software
+     window or on the instrument display.
+   - Double-click the tube information to enter the sample name.
+   - Press the sample loader door button to open the door. Uncap the
+     sample tube, load it with the appropriate adapter, and press the
+     button again to close the door.
+   - Set the sample stop condition to *Sorting* or *None*. Set the
+     recording stop condition to *None*.
+   - Click *Start*, then *Record*. After acquiring some events, click
+     *Pause* and adjust the gates and compensation as needed.
+     #+begin_tip
+     Keep the software window open until the run is complete. Avoid
+     clicking the window’s close (×) button during the run.
+     #+end_tip
+
+5. Sample Sorting
+   - Place the collection tubes in the holder, insert the holder into
+     the collection stage, and close the door.
+   - In the sorting control panel, click *Load Collection*. Select
+     *Auto Record*, *5 mL Tubes*, and *Normal*.
+   - Set the sort gates and stop count.
+   - Resume data acquisition and click *Sort Start*. Click *Stop*
+     when the sort is complete.
+     #+begin_tip
+     *Never open the collection door during sorting.*
+     #+end_tip
+   - Unload the collection tubes.
+   - For the next sample, create and name a new tube entry in the
+     software. Run a small amount of FA3/PBS between samples, then
+     repeat the analysis and sorting steps as needed.
+
+6. Data Export and Post-Sort Rinse
+   - Click a blank area in the graph pane to display *Print PDF* on
+     the ribbon, then use it to generate a PDF.
+   - Run PBS at the highest pressure, then run *Probe Wash*.
+   - After processing all samples, export the database and save it
+     under =C:\FCS\WeiserEvans=.
+
+7. Shutdown
+   - Select *Shutdown* → *Software and Hardware*, then click *Start*.
+   - For the bleach step, select *Normal Cleaning* and use the 10 mL
+     of 10% bleach prepared earlier. Approximately 6 mL should remain
+     after this step.
+   - For the DI water rinse, select *Normal Cleaning* and use the DI
+     water prepared earlier. Leave DI water in the sample probe.
+     Approximately 6 mL should remain after this step.
+   - Click *OK* to confirm shutdown.
+   - Wipe the sample loader, collection area, and collection stage
+     with EtOH.
+   - Refill the sheath fluid, discard the waste, and turn off the
+     compressor and hood.
