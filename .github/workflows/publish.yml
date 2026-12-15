@@ -12,7 +12,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Install Emacs
-        run: sudo apt install emacs-nox --yes
+        run: |
+          sudo apt-get update
+          sudo apt install emacs-nox --yes
       - name: Build site
         run: emacs --batch --load publish.el
       - name: Deploy
