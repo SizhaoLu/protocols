@@ -189,6 +189,17 @@ li {
   margin-bottom: 0.3rem;
 }
 
+/* Org HTML uses the same markup for both ordered-list markers.
+   Use a closing parenthesis for numbered lists nested inside list items. */
+@counter-style protocol-decimal-paren {
+  system: extends decimal;
+  suffix: ") ";
+}
+
+#content li > ol.org-ol {
+  list-style-type: protocol-decimal-paren;
+}
+
 /* ---- Code ---- */
 code, pre {
   font-family: "SF Mono", Menlo, Consolas, monospace;
